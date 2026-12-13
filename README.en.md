@@ -4,6 +4,24 @@ Switch between PCs and chat windows, and Claude Code picks up where it left off.
 
 [한국어](README.md)
 
+## Sound familiar?
+
+- You keep several chat windows open and can't tell **which one is current**
+- You did the same work in another window, and this one **doesn't know how far it got**
+- You're not sure **whether you can close** this chat window
+- You don't know **when to use `/clear`**
+- Moving from the work PC to home means **writing a handoff note by hand**
+
+With relay-board:
+
+- A new window starts with Claude already knowing your active tasks, including work done on other PCs
+- When another window updates the same task, Claude in this window notices
+- After a save, Claude ends with `✅ Board saved — you can close this window`. See that line, and it's safe to close
+- When a task is finished, Claude moves it to done and tells you to `/clear` before the next one
+- Claude writes the handoff notes itself. Commands are only for emergencies
+
+## How it works
+
 relay-board keeps one note file per piece of work in a synced folder (the "board") such as OneDrive, Google Drive, iCloud or Dropbox. When you open a new chat window or move to another PC, Claude reads those notes and continues from "how far we got and what's next". Claude saves and closes tasks on its own.
 
 ## Who it's for
@@ -31,7 +49,7 @@ What Claude receives when you open a new chat window on another PC (fictional da
 When a window opens, Claude automatically receives a summary like this. It is not shown on your screen.
 
 ```text
-[relay-board] PC: Work PC · 작업판: Work · 세션: 5e2f…
+[relay-board] PC: Work PC · 작업판: Work (bind: board=work) · 세션: 5e2f…
 설정: C:\Users\you\.relay-board\config.txt · 작업판 폴더: C:\Users\you\OneDrive\Work\relay-board · 연결 파일: C:\Users\you\.relay-board\sessions\5e2f….bind
 진행 중 (최근순):
 1. Monthly report draft | Home laptop · 12/13 21:40 | 다음: Fill the tables in chapter 4 (tasks/2026-12-10-monthly-report.md)

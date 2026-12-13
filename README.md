@@ -2,7 +2,25 @@
 
 PC 여러 대·대화창 여러 개를 오가도 Claude Code가 하던 일을 이어받습니다.
 
-[English](README.en.md)
+> **English:** a Claude Code plugin that hands off work between PCs and chat windows through a task board in your synced folder. → [Read in English](README.en.md)
+
+## 이런 적 있나요?
+
+- 대화창을 여러 개 띄워 두다 보니 **어느 창이 최신인지** 모르겠다
+- 다른 창에서 같은 일을 했는데, 이 창은 **어디까지 했는지 모른다**
+- 이 대화창을 **닫아도 되는지** 모르겠다
+- `/clear`를 **언제 써야 하는지** 모르겠다
+- 회사 PC에서 하던 일을 집에서 이어 하려면 **인계 메모를 따로 써야** 한다
+
+relay-board를 쓰면 이렇게 됩니다.
+
+- 새 창을 열면 Claude가 진행 중인 작업 목록을 먼저 알고 시작합니다. 다른 PC에서 한 일도 포함됩니다
+- 다른 창에서 같은 작업을 갱신하면, 이 창의 Claude도 알아챕니다
+- 저장이 끝나면 `✅ 작업판 저장됨 — 이 창은 닫아도 됩니다`가 붙습니다. 이 줄이 보이면 닫아도 됩니다
+- 일이 끝나면 `✅ "작업명" 완료로 옮겼어요 — 다음 일은 /clear 후 시작하세요`가 붙습니다
+- 인계 메모는 Claude가 알아서 씁니다. 명령어는 비상용입니다
+
+## 어떻게 동작하나요
 
 하는 일마다 메모 파일을 하나씩 OneDrive·Google Drive·iCloud·Dropbox 같은 동기화 폴더(작업판)에 남깁니다. 다른 PC나 새 대화창을 열면 Claude가 그 메모를 보고 "어디까지 했고 다음에 뭘 할지"부터 이어갑니다. 저장과 완료 처리는 Claude가 알아서 합니다.
 
@@ -29,7 +47,7 @@ PC 여러 대·대화창 여러 개를 오가도 Claude Code가 하던 일을 �
 창을 열면 Claude에게 이런 요약이 자동으로 전달됩니다. 사용자 화면에는 나오지 않습니다.
 
 ```text
-[relay-board] PC: 회사 PC · 작업판: 업무 · 세션: 5e2f…
+[relay-board] PC: 회사 PC · 작업판: 업무 (bind: board=work) · 세션: 5e2f…
 설정: C:\Users\you\.relay-board\config.txt · 작업판 폴더: C:\Users\you\OneDrive\업무\relay-board · 연결 파일: C:\Users\you\.relay-board\sessions\5e2f….bind
 진행 중 (최근순):
 1. 월간 보고서 초안 | 집 노트북 · 12/13 21:40 | 다음: 4장 표 채우기 (tasks/2026-12-10-monthly-report.md)
