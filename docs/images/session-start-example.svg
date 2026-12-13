@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580" font-family="'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+  <!-- Example only: all task names, PC names, paths and dates are fictional. -->
+  <rect x="0" y="0" width="900" height="580" rx="10" fill="#1e1f24"/>
+  <rect x="0" y="0" width="900" height="36" rx="10" fill="#2a2b31"/>
+  <rect x="0" y="26" width="900" height="10" fill="#2a2b31"/>
+  <text x="450" y="23" fill="#a0a3ab" font-size="13" text-anchor="middle">회사 PC — Claude Code 새 대화창 (예시 화면, 가상 데이터)</text>
+
+  <!-- what the hook hands to Claude (not shown to the user) -->
+  <rect x="30" y="56" width="840" height="172" rx="8" fill="#26272d" stroke="#44464e" stroke-dasharray="5 4"/>
+  <text x="46" y="80" fill="#a0a3ab" font-size="12">창을 열면 Claude에게 자동으로 전달되는 요약 (사용자 화면에는 안 나옴, 약 300자)</text>
+  <g fill="#c8cad0" font-size="13" font-family="Consolas,'D2Coding','Menlo',monospace">
+    <text x="46" y="106">[relay-board] PC: 회사 PC · 작업판: 업무 (bind: board=work) · 세션: 5e2f…</text>
+    <text x="46" y="126" fill="#8e919a">설정: C:\Users\me\.relay-board\config.txt · 작업판 폴더: C:\Users\me\OneDrive\relay-board · …</text>
+    <text x="46" y="148">진행 중 (최근순):</text>
+    <text x="46" y="168">1. 월간 보고서 초안 | 집 노트북 · 12/13 21:40 | 다음: 4장 표 채우기</text>
+    <text x="46" y="188">2. 견적 비교 엑셀 정리 | 회사 PC · 12/12 17:05 | 다음: 합계 수식 점검</text>
+    <text x="46" y="208">대기 1건 (7일 이상 손대지 않음 포함)</text>
+  </g>
+
+  <!-- chat -->
+  <rect x="470" y="252" width="400" height="40" rx="10" fill="#3a3d46"/>
+  <text x="490" y="277" fill="#e8e9ec" font-size="14">어제 하던 거 이어서 하자</text>
+
+  <rect x="30" y="310" width="660" height="40" rx="10" fill="#2c2e35"/>
+  <text x="50" y="335" fill="#e8e9ec" font-size="14">이어서 할 작업이 있나요? (1. 월간 보고서 초안  2. 견적 비교 엑셀 정리 / 새 작업)</text>
+
+  <rect x="790" y="368" width="80" height="40" rx="10" fill="#3a3d46"/>
+  <text x="830" y="393" fill="#e8e9ec" font-size="14" text-anchor="middle">1</text>
+
+  <rect x="30" y="426" width="660" height="62" rx="10" fill="#2c2e35"/>
+  <text x="50" y="451" fill="#e8e9ec" font-size="14">「월간 보고서 초안」 이어서 할게요.</text>
+  <text x="50" y="474" fill="#e8e9ec" font-size="14">집 노트북에서 3장까지 쓰셨고, 4장 표 채우기부터 하겠습니다. …</text>
+
+  <rect x="30" y="506" width="660" height="44" rx="10" fill="#2c2e35"/>
+  <text x="50" y="526" fill="#a0a3ab" font-size="13">(4장 표 작성 후 답변 끝)</text>
+  <text x="50" y="544" fill="#7ee2a8" font-size="14">✅ 작업판 저장됨 — 이 창은 닫아도 됩니다</text>
+</svg>

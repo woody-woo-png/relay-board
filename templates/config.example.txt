@@ -1,0 +1,33 @@
+# relay-board settings for THIS PC (example — all names and paths are fictional)
+# Location: ~/.relay-board/config.txt   (Windows: C:\Users\<name>\.relay-board\config.txt)
+# Usually written by /relay-board:setup — you rarely need to edit it by hand.
+# Format: key=value, one per line. Lines starting with # are ignored.
+#
+# pc       = name shown on the board (e.g. "Home laptop")
+# lang     = ko | en
+# default  = board key used when the folder isn't listed below, or "ask" (ask once per folder)
+# board.<key>  = board folder (inside a cloud-synced folder; same folder on every PC)
+# label.<key>  = display name of that board
+# folder.<path>=<key>  = always use this board for this VS Code folder (and its subfolders)
+
+# ---------- Variant A: one board ----------
+pc=Home laptop
+lang=en
+default=main
+board.main=C:\Users\you\OneDrive\Docs\relay-board
+label.main=Board
+
+# ---------- Variant B: two boards (work / personal) ----------
+# Use this instead of variant A (keep only one set of lines in your real file).
+# pc=집 노트북
+# lang=ko
+# default=ask
+# board.work=C:\Users\you\OneDrive\Work\relay-board
+# label.work=업무
+# board.personal=C:\Users\you\OneDrive\Personal\relay-board
+# label.personal=개인
+# folder.C:\Users\you\Projects\company-site=work
+# folder.C:\Users\you\Projects\hobby-app=personal
+#
+# macOS example path:
+# board.personal=/Users/you/Library/Mobile Documents/com~apple~CloudDocs/relay-board

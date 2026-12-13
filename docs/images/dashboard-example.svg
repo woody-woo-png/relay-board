@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+  <!-- Example only: all task names, PC names and dates are fictional. -->
+  <rect x="0" y="0" width="900" height="470" rx="10" fill="#1e1f24"/>
+  <rect x="0" y="0" width="900" height="36" rx="10" fill="#2a2b31"/>
+  <rect x="0" y="26" width="900" height="10" fill="#2a2b31"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f57"/>
+  <circle cx="40" cy="18" r="6" fill="#febc2e"/>
+  <circle cx="60" cy="18" r="6" fill="#28c840"/>
+  <text x="450" y="23" fill="#a0a3ab" font-size="13" text-anchor="middle">대시보드.md — Obsidian (예시 화면, 가상 데이터)</text>
+
+  <text x="30" y="72" fill="#e8e9ec" font-size="22" font-weight="600">작업판 대시보드</text>
+
+  <text x="30" y="110" fill="#c9a0ff" font-size="16" font-weight="600">진행 중 (Active) — 최근 7일, 최근 갱신순</text>
+  <rect x="30" y="120" width="840" height="28" fill="#2a2b31"/>
+  <g fill="#a0a3ab" font-size="13" font-weight="600">
+    <text x="40" y="139">작업</text><text x="240" y="139">PC</text><text x="350" y="139">갱신</text><text x="500" y="139">어디까지</text><text x="700" y="139">다음</text>
+  </g>
+  <g fill="#e8e9ec" font-size="13">
+    <text x="40" y="170" fill="#8ab4ff">월간 보고서 초안</text><text x="240" y="170">집 노트북</text><text x="350" y="170">2026-12-13T21:40</text><text x="500" y="170">3장까지 작성</text><text x="700" y="170">4장 표 채우기</text>
+    <line x1="30" y1="180" x2="870" y2="180" stroke="#33353c"/>
+    <text x="40" y="202" fill="#8ab4ff">견적 비교 엑셀 정리</text><text x="240" y="202">회사 PC</text><text x="350" y="202">2026-12-12T17:05</text><text x="500" y="202">업체 3곳 단가 입력</text><text x="700" y="202">합계 수식 점검</text>
+    <line x1="30" y1="212" x2="870" y2="212" stroke="#33353c"/>
+    <text x="40" y="234" fill="#8ab4ff">가계부 앱 로그인 화면</text><text x="240" y="234">집 데스크톱</text><text x="350" y="234">2026-12-11T23:10</text><text x="500" y="234">버튼 배치 완료</text><text x="700" y="234">비밀번호 찾기 연결</text>
+  </g>
+
+  <text x="30" y="282" fill="#c9a0ff" font-size="16" font-weight="600">대기 (Waiting) — 보류했거나 7일 넘게 손대지 않은 작업</text>
+  <rect x="30" y="292" width="840" height="28" fill="#2a2b31"/>
+  <g fill="#a0a3ab" font-size="13" font-weight="600">
+    <text x="40" y="311">작업</text><text x="240" y="311">PC</text><text x="350" y="311">마지막 갱신</text><text x="500" y="311">다음</text>
+  </g>
+  <g fill="#e8e9ec" font-size="13">
+    <text x="40" y="342" fill="#8ab4ff">회의실 예약 자동화</text><text x="240" y="342">회사 PC</text><text x="350" y="342">2026-12-02T10:20</text><text x="500" y="342">캘린더 권한 받은 뒤 다시 시작</text>
+  </g>
+
+  <text x="30" y="390" fill="#c9a0ff" font-size="16" font-weight="600">최근 완료 (Done) — 10개</text>
+  <rect x="30" y="400" width="840" height="28" fill="#2a2b31"/>
+  <g fill="#a0a3ab" font-size="13" font-weight="600">
+    <text x="40" y="419">작업</text><text x="240" y="419">PC</text><text x="350" y="419">완료</text><text x="500" y="419">결과</text>
+  </g>
+  <g fill="#e8e9ec" font-size="13">
+    <text x="40" y="450" fill="#8ab4ff">출장 정산 메일 초안</text><text x="240" y="450">집 노트북</text><text x="350" y="450">2026-12-10T09:15</text><text x="500" y="450">초안 완성, 임시보관함 저장</text>
+  </g>
+</svg>
