@@ -35,6 +35,10 @@ The commands and messages are Korean-first; English works too (see [Language](#l
 
 ## Screens
 
+A real session (Korean UI; the tasks are made-up demo tasks). In a fresh window the user only typed "let's continue what we did yesterday". Claude read the board, pointed out which task was worked on yesterday, offered both tasks, continued the chosen one and saved it — ending with "✅ Board saved — you can close this window". The `[집 노트북]` ("home laptop") and `자체 점검` ("self-check") lines come from the author's personal settings.
+
+<img src="docs/images/real-session.png" alt="Real session: picking up a task and saving it" width="640">
+
 The board in Obsidian (fictional data):
 
 ![Dashboard example](docs/images/dashboard-example.svg)
