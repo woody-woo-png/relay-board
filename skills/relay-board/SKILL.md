@@ -110,7 +110,7 @@ If the summary says this folder's board is not decided, ask the question it give
 
 ### 3-4. New task
 
-Create `tasks/YYYY-MM-DD-<slug>.md` with one Write in the section-2 shape (status `active`, `progress` = what is being started, `next` = first step, one 기록 line), write the bind, and tell the user in one line: `작업판에 「작업명」으로 기록할게요.` (they may rename it; if they do, change `title` only — keep the file name).
+Create `tasks/YYYY-MM-DD-<slug>.md` with one Write in the section-2 shape (status `active`, `progress` = what is being started, `next` = first step, one 기록 line), write the bind, and tell the user in one line: `작업판에 「작업명」으로 기록할게요.` (they may rename it; if they do, change `title` only — keep the file name). Creating the file is a save: end the reply with the save line that fits (section 4) — the question line if you are waiting for the user's answer.
 
 ## 4. Saving
 
@@ -121,13 +121,16 @@ A save:
 2. Read the bound task file.
 3. ONE Write of the whole file, or at most two Edits (the frontmatter block from `status:` through `next:` as one `old_string`, plus the 기록 line): update `updated`, `pc`, `by_session`, `progress`, `next` (and status if needed), add one 기록 line on top; ticking finished `다음 할 일` items means using the single Write.
 
-Then end that reply with exactly this line (lang=ko):
+Then end that reply with exactly one of these lines (lang=ko):
 
-`✅ 작업판 저장됨 — 이 창은 닫아도 됩니다`
+- Nothing is waiting on the user → `✅ 작업판 저장됨 — 이 창은 닫아도 됩니다`
+- The reply asks the user something the work waits on (approval, a choice, missing information) → `✅ 작업판 저장됨 — 위 질문에 답해 주시면 이어갈게요`
 
-Only on replies where you actually saved. Never on other replies, never twice in one reply.
+**Never say the window can be closed while a question to the user is still open** — it reads as "the work is finished" and the question gets lost. In that case write `next` as the pending decision (e.g. `"승인 대기: ○○ 추가 여부 — 승인 시 ○○ 수정"`) and put the question itself right above the save line, as the last thing in the reply before it.
 
-**Long conversation**: when the conversation has become long (many turns, lots of tool output, or the topic is about to switch), save and end with this line instead of the one above, so the next job starts with a fresh, cheap context:
+Only on replies where you actually saved (creating a task in 3-4 counts as a save). Never on other replies, never twice in one reply.
+
+**Long conversation**: when the conversation has become long (many turns, lots of tool output, or the topic is about to switch) and no question to the user is open, save and end with this line instead of the ones above, so the next job starts with a fresh, cheap context:
 
 `✅ 작업판 저장됨. 다음 일은 /clear 후 시작하시면 좋아요`
 
@@ -151,7 +154,8 @@ Only on replies where you actually saved. Never on other replies, never twice in
 - **Stop-hook message** (`[relay-board] 이 창의 작업이 아직 작업판에 연결되지 않았습니다… (세션: <id>)` or `[relay-board] 작업판 저장 필요… (세션: <id>)`) — the user doesn't see it; it means you ended a reply without the board being up to date. Take the session id from it, then do what it asks right away:
   - not connected → bind (existing task / new task / `task=none`, per 3-1),
   - save needed → save (section 4).
-  Then end with **one line only** — the save line if you saved, otherwise a few words. No apology, no explanation of the hook, no repeating your previous answer.
+  Then end briefly — the save line if you saved (creating a task counts), otherwise a few words. No apology, no explanation of the hook, no repeating your previous answer.
+  **If your previous reply asked the user something** (approval, a choice), the hook's work now sits below that question and would bury it: repeat the question in one short line, then use the question save line (`✅ 작업판 저장됨 — 위 질문에 답해 주시면 이어갈게요`), never the "닫아도 됩니다" line.
   The Stop hook fires when: the window has no bind after 2 replies; or the bound task wasn't saved by you after a reply that used Edit/Write; or 10 replies passed without a save.
 - `설정이 아직 없어요 … /relay-board:setup … (세션: <id>)` — mention once, in one line, that `/relay-board:setup` sets up the board; then help with whatever the user asked. Don't push. Keep the id: if setup runs in this window, bind it right after (see setup step 8).
 - `작업판 "…"의 폴더 경로가 설정에 없습니다` — same: one line pointing to `/relay-board:setup`.
@@ -162,6 +166,7 @@ Talk to the user in the `lang` from `config.txt` (`ko` default). Hook messages a
 
 With `lang=en`, use these exact lines instead:
 - save: `✅ Board saved — you can close this window`
+- save while a question to the user is open: `✅ Board saved — answer the question above to continue`
 - long conversation: `✅ Board saved. Start the next job after /clear`
 - finished: `✅ Moved "<task>" to done — start the next job after /clear (say "reopen" if it isn't)`
 - new task: `Recording this on the board as "<task>".` · resume: `Picking up "<task>".` · ask: `Continue one of these? (1. … 2. … / new task)`

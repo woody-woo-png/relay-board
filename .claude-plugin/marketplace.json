@@ -6,7 +6,7 @@
     {
       "name": "relay-board",
       "description": "Hand off work between PCs and chat windows through a markdown task board in a cloud-synced folder",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "./"
     }
   ]

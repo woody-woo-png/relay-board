@@ -42,8 +42,8 @@ M_CHANGED_HEAD='[relay-board] ⚠️ 이 작업이 다른 창에서 갱신됐습
 M_CHANGED_PROG='어디까지: %s / 다음: %s'
 M_CHANGED_TAIL='작업 파일(%s)을 읽고 최신 상태에서 이어가세요.'
 M_DONE_ELSE='[relay-board] ⚠️ 이 작업이 다른 창에서 완료 처리됨 — %s. 작업 파일은 done/ 폴더에 있습니다. 사용자에게 알리고 이어갈지 물어보세요.'
-M_STOP_UNBOUND='[relay-board] 이 창의 작업이 아직 작업판에 연결되지 않았습니다. 스킬 규칙대로 기존 작업 연결 / 새 작업 생성 / 기록 불필요(task=none) 중 하나를 처리하세요. (세션: %s)'
-M_STOP_SAVE='[relay-board] 작업판 저장 필요: %s를 스킬 규칙대로 갱신한 뒤 답변 끝에 저장 표시를 붙이세요. (세션: %s)'
+M_STOP_UNBOUND='[relay-board] 이 창의 작업이 아직 작업판에 연결되지 않았습니다. 스킬 규칙대로 기존 작업 연결 / 새 작업 생성 / 기록 불필요(task=none) 중 하나를 처리하세요. 직전 답변이 사용자에게 질문(승인·선택)했다면 질문을 한 줄로 다시 쓰고 질문 대기용 표시를 쓰세요("닫아도 됩니다" 금지). (세션: %s)'
+M_STOP_SAVE='[relay-board] 작업판 저장 필요: %s를 스킬 규칙대로 갱신한 뒤 답변 끝에 저장 표시를 붙이세요. 직전 답변이 사용자에게 질문(승인·선택)했다면 질문을 한 줄로 다시 쓰고 질문 대기용 표시를 쓰세요("닫아도 됩니다" 금지). (세션: %s)'
 M_NO_BOARD='[relay-board] 작업판 "%s"의 폴더 경로(board.%s)가 설정에 없습니다. 사용자에게 /relay-board:setup 을 안내하세요.'
 export M_ACTIVE M_NOACTIVE M_LINE M_MORE M_WAITING M_CONFLICT M_Q_JOIN M_Q_END
 

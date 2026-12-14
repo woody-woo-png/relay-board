@@ -146,7 +146,7 @@ Normally you don't type any command.
 
 1. **Picking up when a window opens** — a new chat window hands Claude the list of active tasks (last 7 days, up to 10). If your first message is unclear, Claude asks once: "Continue one of these? (1. … 2. … / new task)". New work gets a new entry on the board.
 2. **Changes from other windows** — if the same task was changed in another window or on another PC, the next time you write in this window Claude reads the latest state and continues from it. If nothing changed, nothing happens.
-3. **Auto save** — after it changes files or finishes a step, Claude saves to the board and ends the reply with `✅ Board saved — you can close this window` (Korean: `✅ 작업판 저장됨 — 이 창은 닫아도 됩니다`). When you see that line, it's safe to close the window. If Claude forgets, there are safety nets:
+3. **Auto save** — after it changes files or finishes a step, Claude saves to the board and ends the reply with `✅ Board saved — you can close this window` (Korean: `✅ 작업판 저장됨 — 이 창은 닫아도 됩니다`). When you see that line, it's safe to close the window. When Claude is waiting for your approval or choice, it ends with `✅ Board saved — answer the question above to continue` instead (Korean: `✅ 작업판 저장됨 — 위 질문에 답해 주시면 이어갈게요`) and never says the window can be closed. If Claude forgets, there are safety nets:
    - If files were changed but the board wasn't saved, Claude is sent back to save before the reply ends.
    - After 10 replies without a save, Claude is asked to save.
    - A window not yet connected to the board is asked to connect after its second reply (a window with only quick questions is marked "nothing to record").
